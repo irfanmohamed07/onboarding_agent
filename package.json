@@ -1,0 +1,19 @@
+{
+  "name": "onboarding-agent",
+  "version": "1.0.0",
+  "description": "Checks Supabase users onboarding status and notifies via Telegram",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "pg": "^8.16.0"
+  }
+}
